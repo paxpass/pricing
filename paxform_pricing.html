@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paxform - Features & Pricing</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        .pricing-table {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 800px;
+        }
+
+        .plan-header {
+            background: linear-gradient(135deg, #667eea 0%, #082db5 100%);
+            color: white;
+        }
+
+        .plan-header th {
+            padding: 20px 15px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .plan-header .plan-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .plan-header .plan-description {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            margin-bottom: 10px;
+        }
+
+        .plan-header .plan-price {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .plan-header .choose-plan {
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            margin-top: 10px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .plan-header .choose-plan:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .category-header {
+            background: #f8f9fa;
+            border-top: 2px solid #e9ecef;
+        }
+
+        .category-header td {
+            padding: 15px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #495057;
+        }
+
+        .feature-row td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .feature-row:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        .feature-name {
+            font-weight: 500;
+            color: #495057;
+        }
+
+        .feature-value {
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .included {
+            color: #28a745;
+            font-weight: 600;
+        }
+
+        .not-included {
+            color: #6c757d;
+            font-style: italic;
+        }
+
+        .limited {
+            color: #fd7e14;
+            font-weight: 500;
+        }
+
+        .premium-only {
+            color: #426ac1;
+            font-weight: 500;
+        }
+
+        .checkmark::before {
+            content: "✓";
+            color: #28a745;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        .cross::before {
+            content: "—";
+            color: #6c757d;
+            margin-right: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            .header h1 {
+                font-size: 2rem;
+            }
+
+            .plan-header th {
+                padding: 15px 10px;
+                font-size: 0.9rem;
+            }
+
+            .feature-row td {
+                padding: 10px 8px;
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>See all features & compare plans</h1>
+        </div>
+
+        <div class="pricing-table">
+            <table>
+                <thead class="plan-header">
+                    <tr>
+                        <th style="text-align: left; width: 25%;">Features</th>
+                        <th>
+                            <div class="plan-name">Free</div>
+                            <div class="plan-description">For individuals who need basic forms.</div>
+                            <div class="plan-price">$0/month</div>
+                            <button class="choose-plan">Choose plan</button>
+                        </th>
+                        <th>
+                            <div class="plan-name">Starter</div>
+                            <div class="plan-description">Essential features for small teams.</div>
+                            <div class="plan-price">$15/month</div>
+                            <button class="choose-plan">Choose plan</button>
+                        </th>
+                        <th>
+                            <div class="plan-name">Professional</div>
+                            <div class="plan-description">Advanced features for growing businesses.</div>
+                            <div class="plan-price">$49/month</div>
+                            <button class="choose-plan">Choose plan</button>
+                        </th>
+                        <th>
+                            <div class="plan-name">Enterprise</div>
+                            <div class="plan-description">Full-featured solution for large organizations.</div>
+                            <div class="plan-price">Contact us</div>
+                            <button class="choose-plan">Choose plan</button>
+                        </th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- Usage -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Usage</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Unlimited forms</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Form responses</td>
+                        <td class="feature-value limited">100 / month</td>
+                        <td class="feature-value limited">1000 / month</td>
+                        <td class="feature-value limited">5000 / month</td>
+                        <td class="feature-value included">Unlimited</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Team seats</td>
+                        <td class="feature-value limited">1 seat</td>
+                        <td class="feature-value limited">3 seats</td>
+                        <td class="feature-value limited">10 seats</td>
+                        <td class="feature-value included">Unlimited</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">File storage</td>
+                        <td class="feature-value limited">100 MB</td>
+                        <td class="feature-value limited">1 GB</td>
+                        <td class="feature-value limited">10 GB</td>
+                        <td class="feature-value included">Unlimited</td>
+                    </tr>
+
+                    <!-- Form Creation & Management -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Form Creation & Management</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Form categories & grouping</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Multiple identities per form</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Privacy policy & terms integration</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Form versioning & history</td>
+                        <td class="feature-value limited">3 versions</td>
+                        <td class="feature-value limited">10 versions</td>
+                        <td class="feature-value limited">50 versions</td>
+                        <td class="feature-value included">Unlimited</td>
+                    </tr>
+
+                    <!-- Embedding & Sharing -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Embedding & Sharing</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Direct webform link</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">iFrame embedding</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">JavaScript embedding</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Pop-up forms</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+
+                    <!-- PDF Processing -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>PDF Processing</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">PDF data extraction</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Basic extraction</td>
+                        <td class="feature-value included checkmark">Advanced extraction</td>
+                        <td class="feature-value included checkmark">AI-powered extraction</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Field mapping</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Manual mapping</td>
+                        <td class="feature-value included checkmark">Smart mapping</td>
+                        <td class="feature-value included checkmark">Auto-mapping</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Auto-complete from PDF</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+
+                    <!-- Access & Security -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Access & Security</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Internal access restrictions</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">QR code access</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Location-based restrictions</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">User-specific access control</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Basic controls</td>
+                        <td class="feature-value included checkmark">Granular permissions</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Selfie verification</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">reCAPTCHA verification</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+
+                    <!-- Communication & Chat -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Communication & Chat</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">One-way chat</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Two-way chat</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Customer-initiated chat</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Stage-based chat controls</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+
+                    <!-- Notifications & Automation -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Notifications & Automation</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Email notifications</td>
+                        <td class="feature-value limited">Basic templates</td>
+                        <td class="feature-value included checkmark">Custom emails</td>
+                        <td class="feature-value included checkmark">Advanced templates</td>
+                        <td class="feature-value included checkmark">Full customization</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Mobile push notifications</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Submission reminders</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Basic reminders</td>
+                        <td class="feature-value included checkmark">Custom intervals</td>
+                        <td class="feature-value included checkmark">Advanced scheduling</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Form expiry settings</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+
+                    <!-- Payments -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Payments</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Payment collection</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Basic payments</td>
+                        <td class="feature-value included checkmark">Advanced payments</td>
+                        <td class="feature-value included checkmark">Enterprise payments</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Multi-currency support</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">3 currencies</td>
+                        <td class="feature-value limited">10 currencies</td>
+                        <td class="feature-value included">All currencies</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Optional payments</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Processing fee transparency</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+
+                    <!-- Branding & Customization -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Branding & Customization</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Custom logo</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Custom colors & themes</td>
+                        <td class="feature-value limited">Basic colors</td>
+                        <td class="feature-value limited">Color picker</td>
+                        <td class="feature-value included checkmark">Full theming</td>
+                        <td class="feature-value included checkmark">Advanced theming</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Paxform branding removal</td>
+                        <td class="feature-value not-included cross">Paxform branding</td>
+                        <td class="feature-value limited">Reduced branding</td>
+                        <td class="feature-value included checkmark">No branding</td>
+                        <td class="feature-value included checkmark">White-label</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Custom profile image display</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+
+                    <!-- Analytics & Tracking -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Analytics & Tracking</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Google Analytics integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Facebook Pixel integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Submission analytics</td>
+                        <td class="feature-value limited">Basic stats</td>
+                        <td class="feature-value limited">Enhanced stats</td>
+                        <td class="feature-value included checkmark">Advanced analytics</td>
+                        <td class="feature-value included checkmark">Enterprise analytics</td>
+                    </tr>
+
+                    <!-- Data Management -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Data Management</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Data export (CSV/JSON)</td>
+                        <td class="feature-value limited">Basic export</td>
+                        <td class="feature-value included checkmark">Full export</td>
+                        <td class="feature-value included checkmark">Advanced export</td>
+                        <td class="feature-value included checkmark">Custom exports</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Status-based filtering</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Multiple submissions per user</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Limited</td>
+                        <td class="feature-value included checkmark">Unlimited</td>
+                        <td class="feature-value included checkmark">Unlimited</td>
+                    </tr>
+
+                    <!-- Workflow & Automation -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Workflow & Automation</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Basic workflows</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Simple workflows</td>
+                        <td class="feature-value included checkmark">Advanced workflows</td>
+                        <td class="feature-value included checkmark">Enterprise workflows</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Pre-built workflow templates</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Basic templates</td>
+                        <td class="feature-value included checkmark">Full template library</td>
+                        <td class="feature-value included checkmark">Custom templates</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Contract management</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Basic contracts</td>
+                        <td class="feature-value included checkmark">Advanced contracts</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Digital signatures</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Basic signatures</td>
+                        <td class="feature-value included checkmark">Advanced signatures</td>
+                    </tr>
+
+                    <!-- API & Integrations -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>API & Integrations</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Google Drive integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Microsoft OneDrive integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Dropbox integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Microsoft SharePoint integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Slack integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">HubSpot integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Pipedrive integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Monday CRM integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Google Calendar integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Zoho integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Xero integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">MYOB integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Clio integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Smokeball integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">FYI integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">WorkSorted integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">REST API access</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Read-only API</td>
+                        <td class="feature-value included checkmark">Full API access</td>
+                        <td class="feature-value included checkmark">Unlimited API calls</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Webhook support</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value limited">Basic webhooks</td>
+                        <td class="feature-value included checkmark">Advanced webhooks</td>
+                        <td class="feature-value included checkmark">Custom webhooks</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Zapier integration</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                        <td class="feature-value included checkmark">Included</td>
+                    </tr>
+
+                    <!-- Support -->
+                    <tr class="category-header">
+                        <td colspan="5"><strong>Support</strong></td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Email support</td>
+                        <td class="feature-value limited">Community support</td>
+                        <td class="feature-value included checkmark">Email support</td>
+                        <td class="feature-value included checkmark">Priority support</td>
+                        <td class="feature-value included checkmark">Dedicated support</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Phone support</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Business hours</td>
+                        <td class="feature-value included checkmark">24/7 support</td>
+                    </tr>
+                    <tr class="feature-row">
+                        <td class="feature-name">Implementation assistance</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value not-included cross">Not included</td>
+                        <td class="feature-value included checkmark">Full onboarding</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
